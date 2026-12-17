@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #3b82f6;
+  --brand-primary-dark: #2563eb;
+  --hero-grad-start: #3b82f6;
+  --hero-grad-mid: #2563eb;
+  --hero-grad-end: #06b6d4;
+  --series-grad-start: #2563eb;
+  --series-grad-mid: #3b82f6;
+  --series-grad-end: #4f46e5;
+  --series-border: #3b82f6;
+  --industry-grad-start: #2563eb;
+  --industry-grad-mid: #3b82f6;
+  --industry-grad-end: #4f46e5;
+  --industry-border: #3b82f6;
+  --page-bg: #ffffff;
+}
+
+body {
+  background-color: var(--page-bg);
+  font-synthesis: none;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Dual range slider styling */
+input[type='range'].range-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  pointer-events: none;
+}
+input[type='range'].range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 16px;
+  width: 16px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid var(--brand-primary);
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
